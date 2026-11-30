@@ -1,0 +1,6 @@
+outils/
+captures/
+src/
+.playwright-mcp/
+*.src
+.historique-gabarits

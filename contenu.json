@@ -1,0 +1,1267 @@
+{
+ "titre": "Carhartt, Carhartt WIP : même logo, deux marques",
+ "chapo": "De Detroit à Weil am Rhein : l'histoire des deux marques, les tissus, les coupes de pantalons mesurées, les vestes, les tailles, les collabs, les faux et les prix du jour (France, Japon détaxé, Vinted). Pour acheter, vérifier et revendre.",
+ "meta": "Cours · Marques · 45 min",
+ "hook": "Même carré sur la poche, deux marques. Voici comment les reconnaître, les mesurer et ne pas payer trop cher.",
+ "img": "img/",
+ "photo_une": {
+  "src": "une.jpg",
+  "cap": "La façade d'un magasin Carhartt Work in Progress à Hambourg, couverte d'une fresque. Photo : Mangan02, CC BY-SA 4.0"
+ },
+ "chapitres": [
+  {
+   "titre": "Detroit",
+   "accroche": "Avant d'être une étiquette sur Vinted, Carhartt était une salopette de cheminot cousue dans un atelier de Detroit.",
+   "versus": [
+    {
+     "src": "cheminots.jpg",
+     "cap": "Des ouvrières d'un dépôt de la Chicago & North Western Railroad, à Clinton (Iowa), en avril 1943 : l'univers des salopettes de cheminot (ce ne sont pas des Carhartt). Photo : Jack Delano, domaine public"
+    },
+    {
+     "src": "siege.jpg",
+     "cap": "Le siège de Carhartt à Dearborn (Michigan), aujourd'hui. Photo : Dwight Burdette, CC BY 3.0"
+    }
+   ],
+   "chiffre": {
+    "v": "137 ans",
+    "t": "d'âge en 2026 pour la marque américaine, née en 1889 (calcul : 2026 moins 1889)."
+   },
+   "paras": [
+    "Hamilton Carhartt naît en 1855 à Macedon Lock, dans l'État de New York, et grandit dans le sud du Michigan. Il commence par un commerce de fournitures pour la maison. Après une discussion avec un homme du chemin de fer, il comprend que les ouvriers manquent de vêtements solides. Son premier produit est une salopette de travail, la bib overall, taillée dans du coton duck et du denim.",
+    "La marque naît à Detroit en 1889, avec presque rien. Les sources ne s'accordent pas sur le matériel : deux machines à coudre pour l'encyclopédie de Detroit et pour Grailed, quatre selon la page d'histoire de Carhartt WIP. Elles s'accordent sur cinq employés. La devise du début est restée célèbre : « Honest value for an honest dollar », une valeur honnête pour un dollar honnête.",
+    "L'entreprise grossit vite. En 1910, elle possède deux filatures de coton, en Géorgie et en Caroline du Sud, et des usines à Detroit, Dallas et San Francisco ; la page de WIP parle de 17 usines en 1914. Le Chore Coat, la veste de corvée en toile, est présenté en 1923 sous la référence CO1. Selon Grailed, la dungaree B01 en firm duck à double devant arrive en 1932, en pleine Grande Dépression.",
+    "En 1911, la marque se lance même dans l'automobile et produit près de 300 « voitures de loisir » par an, une aventure qui échoue sans couler l'entreprise (page WIP et Grailed). Hamilton Carhartt meurt en 1937 dans un accident de voiture à Grosse Pointe et laisse l'entreprise à ses fils. Elle appartient aujourd'hui à ses descendants, avec un siège à Dearborn, ville voisine de Detroit. Retiens ce détail : la marque a été fondée à Detroit, même si une page de l'encyclopédie de la ville écrit Dearborn.",
+    "Deux dates comptent pour ta garde-robe. Le Chore Coat de 1923 est l'ancêtre de la veste que WIP appelle Michigan Coat, dont la fiche dit qu'elle s'en inspire. L'Active Jac, présentée en 1975 d'après les archives de Carhartt, n'a presque pas changé depuis ; sa version WIP a eu droit à une édition des 50 ans en 2025. La B01 américaine d'aujourd'hui est à 59,99 $ sur le site de Carhartt d'après un résumé de recherche, soit environ 55 € avant taxe de vente : le site américain refuse les robots, donc ce prix n'est pas relu en direct."
+   ],
+   "tableau": {
+    "cols": [
+     "Date",
+     "Fait"
+    ],
+    "rows": [
+     [
+      "1889",
+      "Carhartt naît à Detroit"
+     ],
+     [
+      "1923",
+      "Chore Coat CO1 présenté"
+     ],
+     [
+      "1932",
+      "B01, selon Grailed"
+     ],
+     [
+      "1937",
+      "Mort de Hamilton Carhartt"
+     ],
+     [
+      "1975",
+      "Active Jac, selon Carhartt"
+     ]
+    ]
+   },
+   "note": "La toile phare de WIP s'appelle Dearborn, comme la ville du siège de Carhartt. Aucune page que j'ai lue n'explique le lien : c'est probablement un clin d'oeil, mais je ne le sais pas.",
+   "citation": "Carhartt est née d'une salopette de cheminot, pas d'une collection de mode.",
+   "quiz": [
+    {
+     "q": "Pour quels ouvriers Hamilton Carhartt a-t-il d'abord cousu une salopette ?",
+     "options": [
+      "Les cheminots",
+      "Les marins",
+      "Les mineurs"
+     ],
+     "bonne": 0,
+     "ok": "Après une discussion avec un homme du chemin de fer, il cousait une salopette en duck et en denim pour les cheminots.",
+     "ko": "Non : c'est le chemin de fer. La salopette en coton duck et en denim était pour les cheminots."
+    },
+    {
+     "q": "Le Chore Coat CO1 date de 1975.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Le Chore Coat CO1 est présenté en 1923. 1975, c'est la date de l'Active Jac.",
+     "ko": "C'est faux : le CO1 date de 1923. 1975 est la date de l'Active Jac."
+    },
+    {
+     "q": "Où se trouve le siège de Carhartt aujourd'hui ?",
+     "options": [
+      "Detroit",
+      "Dearborn",
+      "Chicago"
+     ],
+     "bonne": 1,
+     "ok": "À Dearborn, ville voisine de Detroit, où la marque est née.",
+     "ko": "Non : le siège est à Dearborn, la ville voisine de Detroit."
+    }
+   ]
+  },
+  {
+   "titre": "WIP",
+   "accroche": "Le même logo sur la poche, une autre histoire : celle d'un Suisse qui voulait des vêtements américains en Europe.",
+   "versus": [
+    {
+     "src": "detroit.jpg",
+     "cap": "Le magasin Carhartt de Detroit, sur Cass Avenue : le logo jaune de la marque américaine. Photo : Isfabriken, CC BY-SA 4.0"
+    },
+    {
+     "src": "une.jpg",
+     "cap": "Le magasin Carhartt Work in Progress de Hambourg : lettres bleues et façade peinte. Photo : Mangan02, CC BY-SA 4.0"
+    }
+   ],
+   "chiffre": {
+    "v": "1/3",
+    "t": "des vêtements WIP sont fabriqués en Tunisie, dans des usines de la marque ou chez des partenaires de longue date (page durabilité de la marque)."
+   },
+   "paras": [
+    "Carhartt WIP n'est pas la marque américaine : c'est sa branche européenne. Tout part d'Edwin Faeh, un designer suisse. En 1989, il se met à importer des produits américains en Europe, Carhartt compris, sous le nom All American Concept. WIP, c'est Work in Progress, le nom que prend son affaire en 1994.",
+    "En 1994, Work in Progress devient le distributeur exclusif de Carhartt en Europe. En 1996, elle obtient une licence pour confectionner des pièces Carhartt hors des États-Unis, et sort sa première collection l'année suivante. Le premier magasin ouvre en 1997 à Londres, sur Neal Street. Depuis, WIP développe ses propres collections en s'inspirant du travail.",
+    "Attention aux raccourcis qui circulent. On lit parfois que WIP vient d'une société Edwin Europe installée à Salzbourg : je n'ai trouvé aucune source qui le dise. Les pages de la marque parlent d'Edwin Faeh, et la société qui exploite le site français s'appelle Work in Progress Textilhandels GmbH, à Weil am Rhein, en Allemagne. Wikipédia date la licence de 1994 et cite aussi son épouse Salomée : le cours suit les dates de la marque.",
+    "La culture a fait le reste. Les rappeurs et les graffeurs adoptent Carhartt dès 1992 pour sa robustesse, le film La Haine en 1995 est l'un des premiers à la montrer, et WIP lance ses équipes de skate et de BMX en 1997. À partir de 2010 viennent les capsules avec A.P.C, Converse, Fragment Design, Junya Watanabe, Nike, Patta, Vans, Vestax ou Vetements. WIP édite aussi un magazine (Rugged en 2003, WIP Magazine depuis 2017), une radio depuis 2008 et un label de musique électronique, Combination Records, créé en 2000.",
+    "Côté fabrication, WIP dit produire presque un tiers de ses vêtements en Tunisie, dans des usines à elle ou chez des partenaires de longue date. En 2023, une vidéo montre la fabrication du Double Knee dans l'une de ses trois usines tunisiennes. En février 2026, 594 fournisseurs sont inscrits dans son réseau de traçabilité. Sa page durabilité ajoute que sa collection est faite de 78 % de coton et de 20 % de matières synthétiques."
+   ],
+   "tableau": {
+    "cols": [
+     "Carhartt (États-Unis)",
+     "Carhartt WIP"
+    ],
+    "rows": [
+     [
+      "Fondée en 1889 à Detroit",
+      "Fondée en 1994 par Edwin Faeh"
+     ],
+     [
+      "Siège à Dearborn (Michigan)",
+      "Siège à Weil am Rhein (Allemagne)"
+     ],
+     [
+      "Vêtements de travail d'abord",
+      "Adapte le travail, selon WIP"
+     ],
+     [
+      "Marque d'origine",
+      "Licenciée depuis 1996"
+     ]
+    ]
+   },
+   "note": "WIP dit qu'elle adapte et modifie les produits de base de Carhartt pour faire ses propres collections. Les termes de la licence (durée, redevances, droits sur les modèles) ne sont publiés nulle part : je ne les connais pas. Même flou sur les magasins : plus de 80 points de vente d'après la page française de la marque, plus de 100 d'après la page anglaise.",
+   "citation": "Depuis 1996, WIP fabrique ses propres collections sous licence.",
+   "quiz": [
+    {
+     "q": "Où est installé le siège de la société Work in Progress ?",
+     "options": [
+      "Detroit",
+      "Weil am Rhein",
+      "Salzbourg"
+     ],
+     "bonne": 1,
+     "ok": "À Weil am Rhein, en Allemagne : c'est l'adresse des mentions légales du site français.",
+     "ko": "Non : les mentions légales du site donnent Weil am Rhein, en Allemagne."
+    },
+    {
+     "q": "En quelle année WIP obtient-elle la licence de fabrication hors des États-Unis ?",
+     "options": [
+      "1989",
+      "1996",
+      "2010"
+     ],
+     "bonne": 1,
+     "ok": "En 1996, selon la page d'histoire de la marque. Elle sort sa première collection en 1997.",
+     "ko": "Non : 1989 est l'année d'All American Concept et 2010 celle des premières capsules. La licence date de 1996."
+    },
+    {
+     "q": "Le premier magasin Carhartt WIP a ouvert à Paris.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Le premier magasin ouvre à Londres, sur Neal Street, en 1997. Paris ne vient qu'en 2021, à Saint-Germain-des-Prés.",
+     "ko": "C'est faux : Londres en 1997, Paris en 2021."
+    }
+   ]
+  },
+  {
+   "titre": "Toiles",
+   "accroche": "Un jean, une toile et un sergé peuvent porter le même nom de modèle. Voilà comment lire ce que ton pantalon est vraiment.",
+   "photo": {
+    "src": "duck.jpg",
+    "cap": "Une toile de coton verte vue de près : le tissage serré, un fil dessus, un fil dessous. Photo : Clescelius, CC BY-SA 3.0"
+   },
+   "versus": [
+    {
+     "src": "velours.jpg",
+     "cap": "À gauche un velours côtelé à grosses côtes, à droite un à côtes fines, avec une règle graduée en pouces pour les compter. Photo : Rocknrollmancer, CC BY-SA 4.0"
+    },
+    {
+     "src": "ripstop.jpg",
+     "cap": "Un ripstop camouflage de coton et nylon : les lignes claires régulières sont les fils de renfort. Photo : MAx 92, CC BY-SA 3.0"
+    }
+   ],
+   "chiffre": {
+    "v": "407 g/m²",
+    "t": "ce que pèse un tissu de 12 oz par yard carré (calcul). La fiche WIP écrit « 12 oz / 340 g » : 340 g est la conversion de 12 onces, pas un poids au mètre carré."
+   },
+   "paras": [
+    "Carhartt WIP donne un nom propre à chacun de ses tissus : Dearborn, Denison, Edgewood, Columbia, Coventry. Ce nom est suivi d'un poids en onces. Sur la fiche, tu lis par exemple « 100 % coton biologique, Dearborn Canvas, 12 oz », c'est-à-dire une toile de coton épaisse. C'est cette ligne, pas le nom du modèle, qui te dit ce que tu achètes.",
+    "La toile Dearborn est le tissu phare. Une toile, ou duck, est un tissu de coton serré, en armure toile : un fil passe dessus, un fil dessous, comme sur la photo. La marque la décrit comme robuste et qui « s'assouplira progressivement à l'usage ». Elle dit aussi que ses produits de base en Dearborn sont en coton biologique certifié.",
+    "Les autres tissus de la liste ont chacun leur caractère. Le Denison est un sergé de polyester-coton 65/35 de 8,8 oz, léger et facile à vivre (Master, Harold). Le Columbia est un ripstop de coton de 6,5 oz, avec un quadrillage de fils plus solides qui arrête les déchirures, posés d'après Wikipédia tous les 5 à 8 millimètres (Regular Cargo, Aviation, Kade). Le Coventry est un velours côtelé à 8 colonnes, c'est-à-dire huit côtes par pouce (Landon, Newel, Simple).",
+    "Le piège, c'est qu'un même nom de modèle peut changer de tissu d'un coloris à l'autre. Au 30/11, hors soldes, le Single Knee existe en toile Dearborn 12 oz dans 11 coloris et en denim Smith 13,5 oz dans 10 autres. Le Landon se décline en velours Coventry, en denim Robertson 12 oz, en sergé Branford 10 oz et en denim Smith. Le Simple change quatre fois de tissu : velours, denim Norco, sergé poly-coton Denison et toile Dearborn.",
+    "Lis les poids avec prudence. Un denim de 11 à 14 oz par yard carré est courant, donc 12 oz n'a rien d'extrême. À côté, les fiches écrivent souvent « 12 oz / 340 g » : or 12 onces font 340 g, c'est une simple conversion de masse, pas un poids au mètre carré. En onces par yard carré, un tissu de 12 oz pèse environ 407 g/m², parce qu'un yard carré fait 0,836 m²."
+   ],
+   "tableau": {
+    "cols": [
+     "Tissu (nom WIP)",
+     "Ce que c'est"
+    ],
+    "rows": [
+     [
+      "Dearborn, 12 oz",
+      "Toile de coton bio, épaisse"
+     ],
+     [
+      "Denison, 8,8 oz",
+      "Sergé 65 % polyester, 35 % coton"
+     ],
+     [
+      "Columbia, 6,5 oz",
+      "Ripstop de coton, léger"
+     ],
+     [
+      "Coventry, 9,7 oz",
+      "Velours côtelé, 8 colonnes"
+     ],
+     [
+      "Smith, 13,5 oz",
+      "Denim de coton épais"
+     ],
+     [
+      "Edgewood, 12 oz",
+      "Denim de coton bleu"
+     ]
+    ]
+   },
+   "note": "La fiche du Klondike écrit « denim Maitland, 13,5 oz / 368 g », mais 368 g correspond à 13 onces, pas à 13,5. Un des deux chiffres est faux et je ne sais pas lequel. L'unité du poids (onces par yard carré ?) n'est pas non plus précisée sur les fiches : c'est la convention du denim, pas une phrase de la marque.",
+   "citation": "Le nom du modèle ne dit pas le tissu : lis la ligne de composition.",
+   "quiz": [
+    {
+     "q": "Que veut dire « 8 Wales » sur un velours Coventry ?",
+     "options": [
+      "8 côtes par pouce",
+      "8 poches",
+      "8 onces"
+     ],
+     "bonne": 0,
+     "ok": "Une wale est une côte du velours, et leur nombre se compte par pouce : ici 8 côtes assez larges.",
+     "ko": "Non : une wale est une côte du velours, et 8 Wales veut dire 8 côtes par pouce."
+    },
+    {
+     "q": "Quel tissu WIP est un ripstop de coton léger ?",
+     "options": [
+      "Denison",
+      "Columbia",
+      "Edgewood"
+     ],
+     "bonne": 1,
+     "ok": "Le Columbia, 6,5 oz, celui du Regular Cargo, de l'Aviation et du Kade.",
+     "ko": "Non : Denison est un sergé poly-coton et Edgewood un denim. Le ripstop de coton s'appelle Columbia."
+    },
+    {
+     "q": "Un Single Knee est toujours en toile Dearborn.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Au 30/11, 10 de ses 21 coloris sont en denim Smith 13,5 oz.",
+     "ko": "C'est faux : sur le rayon du 30/11, 10 coloris sur 21 sont en denim Smith 13,5 oz."
+    },
+    {
+     "q": "Environ combien pèse un tissu de 12 oz par yard carré ?",
+     "options": [
+      "340 g/m²",
+      "407 g/m²",
+      "120 g/m²"
+     ],
+     "bonne": 1,
+     "ok": "12 onces font 340 g, qu'on divise par 0,836 m² : environ 407 g/m².",
+     "ko": "Non : 340 g est la masse de 12 onces. Rapportée à un yard carré de 0,836 m², on arrive à environ 407 g/m²."
+    }
+   ]
+  },
+  {
+   "titre": "Knee",
+   "accroche": "Single Knee, Double Knee, OG, Postal : le pantalon de menuisier devenu pantalon de rue, avec un prix qui suit le lavage.",
+   "versus": [
+    {
+     "src": "carpenter.jpg",
+     "cap": "Un pantalon de travail Carhartt porté, vu de dos : label sur la poche arrière, grande poche à outils sur la cuisse. Photo : Orlandonell, CC BY-SA 4.0"
+    },
+    {
+     "src": "dickies.jpg",
+     "cap": "Un pantalon de menuisier Dickies en toile brune, posé à plat : mêmes poches à outils, autre marque. Photo : Clothingphotoguy, CC BY-SA 4.0"
+    }
+   ],
+   "chiffre": {
+    "v": "+50 €",
+    "t": "sur le même Single Knee : 99 € en rigid, 149 € en heavy stone wash (rayon français, 30/11)."
+   },
+   "paras": [
+    "Le pantalon de travail de base a des poches à outils, une boucle porte-marteau, des rivets et des renforts aux genoux. WIP le dit inspiré de la silhouette originale du pantalon de travail. Le Double Knee ajoute une double épaisseur aux genoux, d'où son nom, et le Single Knee n'en a pas ; les deux sont en coupe relaxed straight. Au 30/11, le Double Knee existe en 19 coloris et le Single Knee en 21 hors soldes, plus 11 coloris de chacun en solde.",
+    "La page WIP du Double Knee le décrit ample à la taille et aux cuisses, droit aux genoux et aux chevilles. Il a d'abord été fait en toile Dearborn, puis en denim délavé ou surteint et en sergé poly-coton. Taille normale ou taille basse ? La fiche se contredit : « Taille normale » dans la rubrique coupe, mais « ce modèle est taille basse » dans le texte.",
+    "Les versions OG sont plus larges. L'OG Single Knee est un loose straight, « plus large à la taille, aux cuisses et aux jambes que le Single Knee classique », et l'OG Double Knee fait le même saut. Les deux sont en denim épais (Camano 12 oz ou Smith 13,5 oz), pas en toile. À lavage égal, le Double Knee et l'OG Double Knee coûtent pareil : 129 € en stone washed des deux côtés.",
+    "Le Postal Single Knee est l'intrus. Il est en polyester-coton 65/35 de 5,2 oz, donc bien plus léger que la toile de 12 oz, avec la même coupe loose straight, les poches à outils et la boucle porte-marteau. Il se vend en S-M-L, avec une cuisse de 37 cm en M. Il est soldé à 49,50 € le 30/11, contre 99 € plein tarif.",
+    "Le prix suit le lavage, pas la coupe. Un Single Knee coûte 99 € en rigid, 119 € en stone washed, 129 € en worn used wash et 149 € en heavy stone wash ; le Double Knee va de 109 € à 159 €. Au 30/11, pendant le Black Friday, des coloris de Single Knee sont à 59,50-74,50 € et des Double Knee à 54,50-79,50 €, soit la moitié du prix. À lavage égal, la coupe OG ne coûte pas plus : l'OG Single Knee en stone washed est à 119 €, comme le Single Knee."
+   ],
+   "tableau": {
+    "cols": [
+     "Modèle",
+     "Ce qui le distingue"
+    ],
+    "rows": [
+     [
+      "Single Knee",
+      "Relaxed straight, genou simple"
+     ],
+     [
+      "Double Knee",
+      "Même coupe, genoux doublés"
+     ],
+     [
+      "OG Single Knee",
+      "Loose straight, denim épais"
+     ],
+     [
+      "OG Double Knee",
+      "Loose straight, genoux doublés"
+     ],
+     [
+      "Postal Single Knee",
+      "Loose straight, poly-coton 5,2 oz"
+     ],
+     [
+      "Jace",
+      "Loose tapered, denim 13,5 oz"
+     ]
+    ]
+   },
+   "note": "« Carpenter pant » n'est pas un modèle WIP : c'est le nom courant de la famille aux poches à outils et à la boucle porte-marteau. Les fiches WIP n'emploient pas le mot ; cherche plutôt « porte-marteau » dans la description. La fiche du Single Knee dit aussi « taille basse » dans son texte, alors que la rubrique coupe dit « Taille normale ».",
+   "citation": "Le prix suit le lavage, pas la coupe.",
+   "quiz": [
+    {
+     "q": "Quel détail repère un pantalon de menuisier ?",
+     "options": [
+      "Poches à outils et boucle porte-marteau",
+      "Cordons de serrage aux chevilles",
+      "Ceinture élastiquée"
+     ],
+     "bonne": 0,
+     "ok": "C'est ce que citent les fiches WIP : poches à outils et boucle porte-marteau.",
+     "ko": "Non : les cordons sont ceux de l'OG Cargo et la ceinture élastiquée celle du Flint. Le menuisier se reconnaît à ses poches à outils et à sa boucle porte-marteau."
+    },
+    {
+     "q": "Combien de plus coûte un Single Knee en heavy stone wash qu'en rigid ?",
+     "options": [
+      "10 €",
+      "50 €",
+      "100 €"
+     ],
+     "bonne": 1,
+     "ok": "99 € contre 149 € : 50 € d'écart pour la même coupe.",
+     "ko": "Non : 99 € en rigid, 149 € en heavy stone wash, soit 50 € d'écart."
+    },
+    {
+     "q": "Lequel est en polyester-coton léger ?",
+     "options": [
+      "Single Knee",
+      "Double Knee",
+      "Postal Single Knee"
+     ],
+     "bonne": 2,
+     "ok": "Le Postal Single Knee : polyester-coton 65/35 de 5,2 oz.",
+     "ko": "Non : le Single Knee et le Double Knee sont en toile Dearborn 12 oz (ou en denim). Le Postal est en polyester-coton de 5,2 oz."
+    }
+   ]
+  },
+  {
+   "titre": "Cargo",
+   "accroche": "Six poches, un passé militaire et trois noms à ne pas confondre : Regular, OG et Aviation.",
+   "photo": {
+    "src": "cargo.jpg",
+    "cap": "Un pantalon cargo vert olive à grandes poches à rabat, d'une autre marque. Photo : Ocdp, CC0"
+   },
+   "chiffre": {
+    "v": "6,5 oz",
+    "t": "le poids du même ripstop de coton Columbia dans le Regular Cargo, l'OG Cargo, l'Aviation et le Kade."
+   },
+   "paras": [
+    "Le cargo vient de l'armée. Le battle dress porté par les forces britanniques dès 1938 avait de grandes poches pour les pansements et les cartes, et les parachutistes américains ont repris l'idée pour leurs rations et leurs munitions. WIP parle elle-même d'un « héritage militaire » dans ses fiches de cargos. La photo montre un pantalon à grandes poches de ce genre, d'une autre marque.",
+    "Le Regular Cargo est la référence : ripstop Columbia de coton rinsed, coupe regular, taille basse, genoux à double épaisseur et chevilles ajustables. Il coûte 119 € plein tarif, et 59,50 à 64,50 € en solde sur six coloris le 30/11. Sa cuisse mesure 34 cm en 32/34, et sa fourche 31 cm, nettement plus que les 27 cm de l'Aviation.",
+    "L'Aviation est un cargo slim, avec des sangles ajustables à la taille et aux chevilles, en taille basse. En 32/32, sa cuisse mesure 33 cm et sa fourche 27 cm, parmi les plus courtes du rayon. L'OG Cargo est son contraire : relaxed loose, assise renforcée, cordons de serrage aux chevilles, 37,5 cm de cuisse. Sa ceinture mesure 94 cm à plat doublée en 32, contre 91 cm pour l'Aviation.",
+    "Trois autres cargos complètent la liste. Le Kade (99 à 139 €) garde le même ripstop avec une coupe relaxed straight, une ceinture et un bas de jambe ajustables. Le Cole Cargo est en sergé Moraga de 8,25 oz, à entrejambe bas et plis devant, à 129 €. L'Osborn est en popeline de coton de 6 oz, à 169 € ; leurs cuisses, avec celle du Kade, vont de 37,5 à 39 cm.",
+    "Pour les reconnaître en dix secondes, regarde le bas de la jambe : sangles ajustables (Aviation, Regular Cargo, Kade), cordons de serrage (OG Cargo), plis et pinces (Cole). Sur Vinted, les titres mélangent tout sous « cargo Carhartt » : vérifie le nom sur la fiche officielle avant de croire l'annonce. Si l'annonce parle d'une toile épaisse alors que la fiche dit ripstop, quelque chose ne colle pas."
+   ],
+   "tableau": {
+    "cols": [
+     "Cargo",
+     "À retenir"
+    ],
+    "rows": [
+     [
+      "Regular Cargo",
+      "Regular, ripstop 6,5 oz, 119 €"
+     ],
+     [
+      "Aviation",
+      "Slim, sangles, fourche 27 cm"
+     ],
+     [
+      "OG Cargo",
+      "Relaxed loose, cordons, 99 €"
+     ],
+     [
+      "Kade",
+      "Relaxed straight, 99 à 139 €"
+     ],
+     [
+      "Cole Cargo",
+      "Sergé Moraga, entrejambe bas"
+     ],
+     [
+      "Osborn",
+      "Popeline 6 oz, 169 €"
+     ]
+    ]
+   },
+   "note": "Je n'ai trouvé aucune source sur la date de lancement de l'Aviation, du Regular Cargo ou de l'OG Cargo : le cours ne les date pas. La page Wikipédia sur les cargos porte elle-même un bandeau « à sourcer », donc l'origine de 1938 est à prendre avec prudence.",
+   "citation": "Regular, OG, Aviation : trois largeurs, un seul tissu, le ripstop Columbia.",
+   "quiz": [
+    {
+     "q": "Quel cargo est slim, avec des sangles aux chevilles ?",
+     "options": [
+      "Aviation",
+      "OG Cargo",
+      "Osborn"
+     ],
+     "bonne": 0,
+     "ok": "L'Aviation : slim, sangles ajustables à la taille et aux chevilles, taille basse.",
+     "ko": "Non : l'OG Cargo est relaxed loose avec des cordons et l'Osborn une popeline. Le slim à sangles, c'est l'Aviation."
+    },
+    {
+     "q": "Le Regular Cargo est en toile Dearborn.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Il est en ripstop Columbia de coton, 6,5 oz.",
+     "ko": "C'est faux : le Regular Cargo est en ripstop Columbia, pas en toile Dearborn."
+    },
+    {
+     "q": "Lequel est le plus cher plein tarif ?",
+     "options": [
+      "Kade",
+      "Osborn",
+      "Regular Cargo"
+     ],
+     "bonne": 1,
+     "ok": "L'Osborn : 169 €.",
+     "ko": "Non : le Kade vaut 99 à 139 € et le Regular Cargo 119 €. L'Osborn est à 169 €."
+    }
+   ]
+  },
+  {
+   "titre": "Chino",
+   "accroche": "Master, Sid, Harold, Calder : le rayon discret, en sergé, que personne ne regarde et qui coûte 89 à 119 €.",
+   "chiffre": {
+    "v": "8,8 oz",
+    "t": "le poids du sergé Denison (65 % polyester, 35 % coton) du Master, de l'OG Master et du Harold."
+   },
+   "paras": [
+    "Un chino est un pantalon de ville en sergé léger. Le mot vient du chino cloth, un sergé de coton développé au milieu du XIXe siècle pour des uniformes militaires britanniques, puis adopté par l'armée américaine. On ne sait pas pourquoi les vétérans américains l'ont appelé « chino ». Chez WIP, la famille va du Master, venu du travail, au Sid, un pantalon stretch.",
+    "Le Master est le chino de la liste : sergé Denison polyester-coton de 8,8 oz, relaxed tapered, deux poches latérales et deux poches arrière, avec le Square Label cousu à l'arrière, comme sur la plupart des pantalons WIP (le Module porte un Flag Label). Il coûte 99 €. En 32/32, sa cuisse mesure 34 cm, sa ceinture 93 cm à plat doublée et sa longueur intérieure 81,5 cm.",
+    "L'OG Master est plus droit : relaxed straight, avec 34,5 cm de cuisse en 32. Le Harold (regular straight, 99 €) et le Module (coton sergé 11,2 oz, relaxed tapered, 89 €) ont tous deux 36 cm de cuisse. Le Brady, en sergé Cooper de coton 9,3 oz à 119 €, mesure 37,5 cm en taille M. Le Calder, en sergé de coton et polyester de 8,5 oz, est à 119 €.",
+    "Le Sid est le plus fin : slim tapered, taille basse, en sergé stretch Lamar de 8,6 oz (46 % coton, 38 % T400, 16 % polyester), à 99 €. En 32/32, sa cuisse mesure 31,5 cm et sa fourche 24 cm : parmi les 43 modèles mesurés, c'est le plus étroit et le plus court. La fourche, distance entre le haut de la ceinture et la couture d'entrejambe, est le chiffre qui dit si un pantalon est à taille basse : plus elle est courte, plus la ceinture descend. La marque décrit le Sid comme un chino classique.",
+    "Le Simple est le piège de la famille. Même nom, quatre tissus : denim Norco de 11,25 oz (9 coloris), velours (5), sergé poly-coton Denison (5) et toile Dearborn (1). Il est en relaxed straight, avec 36 cm de cuisse en 32/32, et coûte de 89 à 139 € selon le lavage : 89 € en rigid, 139 € en tobacco used wash."
+   ],
+   "tableau": {
+    "cols": [
+     "Chino",
+     "Coupe et cuisse en 32"
+    ],
+    "rows": [
+     [
+      "Sid",
+      "Slim tapered, 31,5 cm"
+     ],
+     [
+      "Master",
+      "Relaxed tapered, 34 cm"
+     ],
+     [
+      "OG Master",
+      "Relaxed straight, 34,5 cm"
+     ],
+     [
+      "Harold",
+      "Regular straight, 36 cm"
+     ],
+     [
+      "Module",
+      "Relaxed tapered, 36 cm"
+     ],
+     [
+      "Calder",
+      "Relaxed tapered, 36 cm"
+     ]
+    ]
+   },
+   "note": "Pierce, Colton, Vista, Maitland : ces noms ne sont pas au rayon pantalons homme français du 30/11. Le Pierce existe dans les boutiques américaines de WIP (relaxed straight, sergé Acadia 8,5 oz selon une fiche). « Colton » est peut-être le Colston, dont je n'ai pas lu la fiche. Vista n'apparaît que comme jogging chez un revendeur, et Maitland est un nom de denim de 13,5 oz, pas un pantalon.",
+   "citation": "Un chino WIP se juge à sa cuisse : de 31,5 à 36 cm en taille 32.",
+   "quiz": [
+    {
+     "q": "Quel chino est slim tapered avec du stretch ?",
+     "options": [
+      "Sid",
+      "Master",
+      "Harold"
+     ],
+     "bonne": 0,
+     "ok": "Le Sid : sergé stretch Lamar, slim tapered, taille basse.",
+     "ko": "Non : le Master est relaxed tapered et le Harold regular straight. Le slim stretch, c'est le Sid."
+    },
+    {
+     "q": "Quelle est la composition du sergé Denison ?",
+     "options": [
+      "100 % coton",
+      "65 % polyester, 35 % coton",
+      "100 % nylon"
+     ],
+     "bonne": 1,
+     "ok": "65 % polyester, 35 % coton, 8,8 oz.",
+     "ko": "Non : le Denison est un mélange, 65 % polyester et 35 % coton."
+    },
+    {
+     "q": "Quel chino est en coton sergé épais de 11,2 oz, à 89 € ?",
+     "options": [
+      "Module",
+      "Harold",
+      "Calder"
+     ],
+     "bonne": 0,
+     "ok": "Le Module : coton sergé Watertown de 11,2 oz, relaxed tapered, 89 €.",
+     "ko": "Non : le Harold est en polyester-coton Denison et le Calder en sergé Jefferson. Le coton sergé de 11,2 oz à 89 €, c'est le Module."
+    }
+   ]
+  },
+  {
+   "titre": "Jeans",
+   "accroche": "Marlow, Klondike, Payson, Ruben : cinq poches ne veut pas dire jean classique, et « wide » ne veut pas dire large aux cuisses.",
+   "photo": {
+    "src": "denim.jpg",
+    "cap": "Un denim en sergé brisé vu de près, deux faces côte à côte : le côté foncé et le côté clair (jean d'une autre marque). Photo : Olgierd Rudak, CC BY-SA 4.0"
+   },
+   "chiffre": {
+    "v": "35 cm",
+    "t": "de cuisse pour un Payson « wide » en 32, contre 33 cm pour le Marlow et 36 cm pour un Double Knee."
+   },
+   "paras": [
+    "Un cinq poches a deux poches avant, deux poches arrière et la petite poche de monnaie. Chez WIP, ce n'est pas seulement du denim : l'Aaron et le Brandon sont aussi en toile Dearborn, le Landon en velours. Le Marlow, en denim bleu Edgewood de 12 oz, relaxed straight avec une jambe légèrement fuselée sous le genou, est l'un des plus fins : cuisse 33 cm et fourche 29 cm en 32/32. Il coûte 79 € en Blue Rinsed et 119 € dans les lavages sombres.",
+    "Le Payson est vendu « wide straight », mais sa cuisse mesure 35 cm en taille 32, soit 2 cm de plus que le Marlow seulement. Sa largeur est en bas de jambe, pas en haut. Il est en denim Boston de 15,75 oz, composé de 80 % de coton et 20 % de coton recyclé. La fiche se contredit : le texte dit « polyester-coton », la composition affichée dit 80/20 coton et coton recyclé.",
+    "Le Ruben est le jean à jambe ballon (barrel). Denim Boston de 15,75 oz, taille basse, 99 € en rinsed, 109 € en stone washed, 119 € en destroy wash. Le 11/11, la marque n'avait pas publié ses mesures ; au 30/11, sa cuisse mesure 38 cm en 32, mais la largeur au genou, qui fait la forme, reste inconnue. Avis, pas un fait : c'est la coupe qui vieillira le plus vite, et elle demande une chaussure fine pour que la jambe se resserre sur la cheville.",
+    "Le Jace et le Brandon sont les amples. Le Jace, en loose tapered et denim Smith 13,5 oz, coûte 99 € pour 38,5 cm de cuisse en 32. Le Brandon est en loose straight, 38 cm de cuisse en M, et change de tissu selon le coloris (denim Smith, velours, sergé Clark ou toile Dearborn). Le Klondike (denim Maitland, regular tapered, 32 cm de cuisse) et l'Aaron (toile Dearborn 12 oz, regular tapered, 33,5 cm) sont les plus près du corps.",
+    "Pour choisir sans te tromper, lis la coupe en deux mots sur la fiche (« Regular, Tapered », « Loose, Straight ») avant la couleur. Ouvre ensuite le guide des tailles et regarde la cuisse : c'est le seul chiffre de largeur que la marque publie. Le prix suit le lavage : le Landon va de 89 € en rigid à 139 € en splatter, et le moins cher du rayon pantalons homme au 30/11 est un Marlow Blue Rinsed à 79 €."
+   ],
+   "tableau": {
+    "cols": [
+     "Jean 5 poches",
+     "Coupe et cuisse en 32"
+    ],
+    "rows": [
+     [
+      "Klondike",
+      "Regular tapered, 32 cm"
+     ],
+     [
+      "Marlow",
+      "Relaxed straight, 33 cm"
+     ],
+     [
+      "Aaron",
+      "Regular tapered, 33,5 cm"
+     ],
+     [
+      "Payson",
+      "Wide straight, 35 cm"
+     ],
+     [
+      "Ruben",
+      "Balloon, 38 cm"
+     ],
+     [
+      "Jace",
+      "Loose tapered, 38,5 cm"
+     ]
+    ]
+   },
+   "note": "Le Brandon, le Landon et le Simple changent de tissu selon le coloris. Landon et Payson sont décrits « taille basse » dans le texte, alors que la rubrique coupe dit « Taille normale ». L'ancien guide donnait aussi cet avis, à lire comme tel et non comme un fait : si tu n'as qu'un seul Carhartt, la relaxed straight est la coupe la plus polyvalente.",
+   "citation": "« Wide » ne dit pas la cuisse : ouvre le guide des tailles.",
+   "quiz": [
+    {
+     "q": "Quel jean WIP a une jambe ballon ?",
+     "options": [
+      "Ruben",
+      "Marlow",
+      "Klondike"
+     ],
+     "bonne": 0,
+     "ok": "Le Ruben (barrel-leg) : cuisse 38 cm en 32.",
+     "ko": "Non : le Marlow est relaxed straight et le Klondike regular tapered. La jambe ballon, c'est le Ruben."
+    },
+    {
+     "q": "Payson « wide straight » : combien de cuisse en taille 32 ?",
+     "options": [
+      "31 cm",
+      "35 cm",
+      "41 cm"
+     ],
+     "bonne": 1,
+     "ok": "35 cm, soit 2 cm de plus que le Marlow.",
+     "ko": "Non : 35 cm. Sa largeur est en bas de jambe, pas aux cuisses."
+    },
+    {
+     "q": "L'Aaron est en denim.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "L'Aaron est en toile Dearborn bio de 12 oz.",
+     "ko": "C'est faux : l'Aaron est en toile Dearborn, pas en denim."
+    }
+   ]
+  },
+  {
+   "titre": "Mesures",
+   "accroche": "Le guide des tailles de chaque fiche donne un seul vrai chiffre de largeur : la cuisse. Voici les modèles côte à côte.",
+   "chiffre": {
+    "v": "0 ourlet",
+    "t": "c'est ce que publie la marque sur 45 fiches de pantalons : ni largeur d'ourlet, ni largeur de genou. À mesurer toi-même."
+   },
+   "paras": [
+    "Pour chaque pantalon, la fiche WIP donne la taille à plat, la largeur de cuisse, la hauteur de fourche devant, la longueur extérieure et la longueur intérieure. Elle ne donne ni largeur de genou ni largeur d'ourlet : j'ai lu 45 modèles sur le site français le 30/11. Quarante-trois donnent une cuisse, les deux collabs Nicholas Daley non. La fiche des vestes donne la poitrine à plat, la longueur de manche et la longueur du dos.",
+    "Le guide dit lui-même que les mesures peuvent légèrement varier, que la coupe peut varier selon le style, et qu'il ne vaut que pour les produits Carhartt WIP. Pour comparer avec un pantalon que tu portes, pose-le à plat et mesure la cuisse sous la couture d'entrejambe. Compare ensuite avec la taille voisine du tableau. Le guide explique aussi comment mesurer chaque chiffre, avec un schéma pour les hauts, les bas et les salopettes.",
+    "Du plus près du corps au plus large, en taille 32 (ou M quand la taille est en S-M-L) : Sid 31,5 cm, Klondike 32, Marlow 33, Aaron 33,5, Master 34, Payson 35, Double Knee 36, OG Single Knee 37, Ruben 38, Jace 38,5, Brockman 39,5, Evan 40. Les six pantalons qui n'avaient pas de mesures le 11/11 (Ruben, Ruben Double Knee, Brandon, Aaron, OG Double Knee, Lawter) en ont tous au 30/11.",
+    "Regarde aussi la ceinture. En taille 32, elle mesure 88 cm sur un Double Knee, 89 sur un Marlow et 94 sur un OG Cargo quand on double la largeur à plat, soit de 34,6 à 37 pouces. L'étiquette ne donne donc pas le tour de taille réel : un OG Cargo en 32 tombe à 37 pouces, un Double Knee à 34,6, soit 6 cm d'écart. Les revendeurs conseillent tantôt ta taille, tantôt une taille en dessous : mesure plutôt que deviner.",
+    "Ta sélection du 11/11 contenait le Marlow, le Payson, le Jace, le Ruben et le Postal Single Knee. Du plus fin au plus large aux cuisses : Marlow 33 cm, Payson 35, Postal 37 (en M), Ruben 38, Jace 38,5. Pour les vestes, regarde la poitrine à plat : en M, l'OG Active mesure 67 cm contre 60 pour l'Active Jacket, soit 14 cm de tour en plus. Postal, Brady, Brandon, OG Single Knee et OG Double Knee se vendent en S-M-L : leur cuisse se compare à la taille M, pas au 32."
+   ],
+   "cartes_col": "Pantalon (32 ou M)",
+   "cartes": [
+    {
+     "titre": "Sid, slim tapered",
+     "lignes": [
+      [
+       "Cuisse",
+       "31,5 cm"
+      ],
+      [
+       "Ceinture",
+       "87 cm"
+      ]
+     ]
+    },
+    {
+     "titre": "Marlow, relaxed straight",
+     "lignes": [
+      [
+       "Cuisse",
+       "33 cm"
+      ],
+      [
+       "Ceinture",
+       "89 cm"
+      ]
+     ]
+    },
+    {
+     "titre": "Master, relaxed tapered",
+     "lignes": [
+      [
+       "Cuisse",
+       "34 cm"
+      ],
+      [
+       "Ceinture",
+       "93 cm"
+      ]
+     ]
+    },
+    {
+     "titre": "Payson, wide straight",
+     "lignes": [
+      [
+       "Cuisse",
+       "35 cm"
+      ],
+      [
+       "Ceinture",
+       "90 cm"
+      ]
+     ]
+    },
+    {
+     "titre": "Double Knee, relaxed straight",
+     "lignes": [
+      [
+       "Cuisse",
+       "36 cm"
+      ],
+      [
+       "Ceinture",
+       "88 cm"
+      ]
+     ]
+    },
+    {
+     "titre": "OG Single Knee (M), loose straight",
+     "lignes": [
+      [
+       "Cuisse",
+       "37 cm"
+      ],
+      [
+       "Ceinture",
+       "90 cm"
+      ]
+     ]
+    },
+    {
+     "titre": "Ruben, balloon",
+     "lignes": [
+      [
+       "Cuisse",
+       "38 cm"
+      ],
+      [
+       "Ceinture",
+       "88 cm"
+      ]
+     ]
+    },
+    {
+     "titre": "Jace, loose tapered",
+     "lignes": [
+      [
+       "Cuisse",
+       "38,5 cm"
+      ],
+      [
+       "Ceinture",
+       "89 cm"
+      ]
+     ]
+    },
+    {
+     "titre": "Evan, loose tapered",
+     "lignes": [
+      [
+       "Cuisse",
+       "40 cm"
+      ],
+      [
+       "Ceinture",
+       "89 cm"
+      ]
+     ]
+    }
+   ],
+   "liste": [
+    {
+     "titre": "Mesure ton pantalon",
+     "texte": "À plat, ceinture fermée : largeur de ceinture, cuisse sous la couture d'entrejambe, fourche, longueur intérieure."
+    },
+    {
+     "titre": "Compare à la fiche",
+     "texte": "Prends les centimètres du guide des tailles du modèle, pas l'étiquette. Si ta cuisse tombe entre deux tailles, regarde la fourche et la longueur."
+    },
+    {
+     "titre": "Pour l'ourlet",
+     "texte": "Mesure-le toi-même sur une pièce posée à plat : la marque ne le publie pas."
+    }
+   ],
+   "note": "La ceinture réelle est mon calcul : la marque donne la largeur à plat et sa consigne dit de mesurer droit à travers la ceinture, donc je la double. Les tolérances ne sont pas publiées. Les conseils « prends une taille en dessous » viennent de revendeurs et de fiches de saisons anciennes, pas de la fiche actuelle.",
+   "citation": "Mesure ton pantalon préféré, puis cherche le chiffre le plus proche dans le guide.",
+   "quiz": [
+    {
+     "q": "Quel chiffre de largeur la marque publie-t-elle sur les fiches ?",
+     "options": [
+      "La cuisse",
+      "L'ourlet",
+      "Le genou"
+     ],
+     "bonne": 0,
+     "ok": "La cuisse, mesurée sous la couture d'entrejambe. L'ourlet et le genou ne sont pas publiés.",
+     "ko": "Non : la marque publie la cuisse, jamais l'ourlet ni le genou."
+    },
+    {
+     "q": "Quelle est la ceinture réelle d'un Double Knee en taille 32 ?",
+     "options": [
+      "81 cm",
+      "88 cm",
+      "96 cm"
+     ],
+     "bonne": 1,
+     "ok": "44 cm à plat, soit 88 cm : environ 34,6 pouces.",
+     "ko": "Non : la fiche donne 44 cm à plat, donc 88 cm de tour."
+    },
+    {
+     "q": "Lequel a la cuisse la plus fine en taille 32 ?",
+     "options": [
+      "Sid",
+      "Marlow",
+      "Payson"
+     ],
+     "bonne": 0,
+     "ok": "Le Sid : 31,5 cm.",
+     "ko": "Non : Marlow 33 cm, Payson 35 cm. Le Sid est le plus fin avec 31,5 cm."
+    }
+   ]
+  },
+  {
+   "titre": "Vestes",
+   "accroche": "OG Active, Detroit, Michigan, Santa Fe, Chore Coat : des vestes de travail, et un « OG » qui veut dire plus large.",
+   "photo": {
+    "src": "chore.jpg",
+    "cap": "Une chore jacket en ripstop de coton d'une autre marque : col plat, boutons devant et poches plaquées. Photo : ajay_suresh, CC BY 2.0"
+   },
+   "versus": [
+    {
+     "src": "activejac.jpg",
+     "cap": "Une Active Jac noire très usée : capuche, poche kangourou et étiquette de poche. Photo : weeniebunvintage on depop, CC BY 4.0"
+    },
+    {
+     "src": "sierra.jpg",
+     "cap": "Une veste de travail Carhartt sable à capuche doublée de sherpa, avec zip central et poches passepoilées. Photo : Eli Duke, CC BY-SA 2.0"
+    }
+   ],
+   "chiffre": {
+    "v": "+14 cm",
+    "t": "de tour de poitrine entre une OG Active (134 cm) et une Active Jacket (120 cm) en taille M, poitrine à plat doublée."
+   },
+   "paras": [
+    "L'Active Jac américaine est présentée en 1975 d'après les archives de Carhartt. Côté WIP, l'Active Jacket (toile Dearborn 11,3 oz, doublure 3M Thinsulate, 199 €) et l'OG Active Jacket (toile Dearborn bio 12 oz, doublure popeline et nylon, capuche, 179 à 249 € sur les coloris courants) se partagent le rayon. L'OG est en « coupe loose originale, légèrement plus boxy et oversize ». En 2025, pour les 50 ans, WIP a sorti une édition spéciale, jusqu'à une OG Active en cuir à 1 490 €.",
+    "Le Detroit Jacket est zippé devant, non doublé, avec un col en velours côtelé et une base et des poignets réglables par pressions. Il est en toile Dearborn 12 oz et coûte 179 à 199 €. En M, il mesure 56 cm de poitrine à plat, contre 62 cm pour l'OG Detroit. L'OG Detroit est plus ample et doublé : denim Smith 13,5 oz, flanelle au corps et taffetas aux manches, double zip, 179 à 279 €.",
+    "Le Michigan Coat est le cousin du Chore Coat : la fiche dit qu'il s'en inspire, sans doublure, avec des poches plaquées devant et un col en velours côtelé. Il est en toile Dearborn 12 oz, de 159 à 189 € plein tarif et à 94,50 € en solde le 30/11. L'OG Chore Coat est doublé (matelassé) et plus large, de 209 à 239 €. L'OG Santa Fe, matelassé aussi avec un col en velours côtelé, est à 229-249 €.",
+    "Le Nimbus Pullover n'est plus au rayon français sous ce nom. La fiche la plus proche est le Windbreaker Pullover (Winter) : nylon Supplex de 4,3 oz, doublé de molleton, 179 €. Rien ne prouve que ce soit le Nimbus renommé ; des revendeurs décrivent le Nimbus comme un pull-over en Supplex de 5 oz, doublé de polaire. Les liners sont des couches de dessous : le Blevin Liner est en polaire de polyester de 9,1 oz, de 159 à 179 €, le Prentis Liner en pile de polyester de 10,3 oz à 169 €.",
+    "Pour lire une taille de veste, regarde la poitrine à plat. En M, l'Active Jacket mesure 60 cm (120 cm de tour), le Detroit et le Michigan Coat 56 (112), l'OG Chore Coat 61,5, l'OG Detroit 62, l'OG Santa Fe 65,5 et l'OG Active 67 (134). Les OG sont donc nettement plus larges : prends la poitrine du tableau, pas la lettre de la taille."
+   ],
+   "tableau": {
+    "cols": [
+     "Veste",
+     "Ce qui la distingue"
+    ],
+    "rows": [
+     [
+      "Active Jacket",
+      "Capuche, Thinsulate, 11,3 oz"
+     ],
+     [
+      "OG Active",
+      "Capuche, loose OG, 12 oz bio"
+     ],
+     [
+      "Detroit",
+      "Zip, col velours, non doublée"
+     ],
+     [
+      "OG Detroit",
+      "Denim 13,5 oz, flanelle, ample"
+     ],
+     [
+      "Michigan Coat",
+      "Chore sans doublure, col velours"
+     ],
+     [
+      "OG Santa Fe",
+      "Matelassée, aged canvas"
+     ]
+    ]
+   },
+   "note": "Le blog Stridewise dit que le Detroit date de 1954 et que le nom « Detroit » apparaît en 1998 : ce n'est pas une source de Carhartt, je n'ai rien vérifié, donc c'est une croyance. L'Active Jacket WIP est en coton non bio (11,3 oz), contrairement à l'OG Active (bio, 12 oz) : lis la composition.",
+   "citation": "OG chez WIP : coupe loose, plus large que la version classique.",
+   "quiz": [
+    {
+     "q": "Quelle veste est un Chore Coat sans doublure ?",
+     "options": [
+      "Michigan Coat",
+      "OG Santa Fe",
+      "OG Chicago"
+     ],
+     "bonne": 0,
+     "ok": "Le Michigan Coat : inspiré du Chore Coat, non doublé, col en velours côtelé.",
+     "ko": "Non : l'OG Santa Fe et l'OG Chicago sont doublés (matelassés). Le Chore Coat sans doublure, c'est le Michigan Coat."
+    },
+    {
+     "q": "Qu'a fêté WIP en 2025 ?",
+     "options": [
+      "Les 50 ans de l'Active Jacket",
+      "Les 100 ans du Chore Coat",
+      "Les 30 ans de la marque"
+     ],
+     "bonne": 0,
+     "ok": "Les 50 ans de l'Active Jacket, avec Sedimental Works, présentés à la Tate Modern.",
+     "ko": "Non : en 2025, WIP a célébré les 50 ans de l'Active Jacket."
+    },
+    {
+     "q": "L'OG Active est plus étroite qu'une Active Jacket en taille M.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Elle est plus large : 67 cm à plat contre 60 cm.",
+     "ko": "C'est faux : 67 cm de poitrine à plat pour l'OG Active, 60 cm pour l'Active Jacket."
+    }
+   ]
+  },
+  {
+   "titre": "Collabs",
+   "accroche": "Patta, Nike, sacai, Nicholas Daley : une collab se vend à part, pas au prix du rayon.",
+   "chiffre": {
+    "v": "1 490 €",
+    "t": "l'OG Active Jacket 50th Anniversary en cuir, au rayon français le 30/11, plein tarif."
+   },
+   "paras": [
+    "Depuis 2010, WIP présente des capsules avec des marques proches de son esprit : A.P.C, Converse, Fragment Design, Junya Watanabe, Nike, Patta, Vans, Vestax, Vetements. D'autres suivent : Isle Skateboards et Underground Resistance en 2017, GORE-TEX INFINIUM et AWAKE NYC en 2020, Toogood, New Balance, Liberty Fabrics et Quartersnacks en 2022, sacai en 2023. En 2025 vient Sedimental Works, pour les 50 ans de l'Active Jacket. WIP présente ces capsules comme des projets avec des marques qui partagent le même esprit.",
+    "Au 30/11, le rayon français des collabs montre Nike (Air Max Goadome Low à 189 €, Windrunner x Drewe Pant à 149 €), Patta (OG Double Knee à 199 €, OG Active Jacket à 349 €, vest à 199 €), F.C. Real Bristol, Audio Archives et Sedimental Works. S'y ajoutent Nicholas Daley, dont l'OG Double Knee coûte 279 € et le Cargo Pant 269 €. La collab sacai affiche un tee-shirt à 430 €, soldé 215 €.",
+    "Une collab, c'est souvent la même coupe avec un autre tissu, une autre étiquette et un prix en plus. L'OG Double Knee Patta, en toile Dearborn de 11,35 oz, coûte 199 € contre 119 à 149 € pour un OG Double Knee de base. Celui de Nicholas Daley est en velours polyester-coton (56 / 44) à 279 €. Au Japon, le Patta OG Double Knee est à 46 200 ¥ TTC, soit environ 240 € hors taxe.",
+    "Sur Vinted le 30/11, les annonces de collabs sont très au-dessus des modèles de base. Un Double Knee WIP ordinaire tourne autour de 59 € demandés (médiane de 36 annonces). Un Double Knee Palace x Carhartt WIP neuf avec étiquette est annoncé 295 €, un modèle L'Art de l'Automobile 250 €, un Michigan Coat Awake NY 349,99 €. Un Michigan Coat « open store Shibuya » en M est annoncé 299 €, alors que la médiane des Michigan Coat de la page est à 120 €.",
+    "Attention à ce que ces chiffres valent. Ce sont des prix demandés par des vendeurs, lus sur la première page de résultats, pas des prix de vente : je n'ai aucun prix réellement payé. Entre le prix du rayon, le prix de l'annonce et le prix payé, trois chiffres existent pour la même pièce. Pour mesurer le marché, il faudrait des ventes terminées, et je n'en ai pas trouvé."
+   ],
+   "tableau": {
+    "cols": [
+     "Collab (rayon FR, 30/11)",
+     "Prix"
+    ],
+    "rows": [
+     [
+      "Nike Windrunner x Drewe Pant",
+      "149 €"
+     ],
+     [
+      "Patta OG Double Knee",
+      "199 €"
+     ],
+     [
+      "Patta OG Active Jacket",
+      "349 €"
+     ],
+     [
+      "Nicholas Daley OG Double Knee",
+      "279 €"
+     ],
+     [
+      "Air Max Goadome Low",
+      "189 €"
+     ],
+     [
+      "OG Active 50th, cuir",
+      "1 490 €"
+     ]
+    ]
+   },
+   "note": "Palace x Carhartt WIP et L'Art de l'Automobile apparaissent dans des annonces Vinted : je n'ai pas retrouvé de fiche officielle du Palace, donc je ne sais pas combien de pièces existent. L'Art de l'Automobile figure dans la liste des collabs 2021 de WIP.",
+   "citation": "Rayon, annonce, vente réelle : trois prix différents pour la même pièce.",
+   "quiz": [
+    {
+     "q": "Quelle marque japonaise collabore avec WIP en 2023 ?",
+     "options": [
+      "sacai",
+      "Patta",
+      "Toogood"
+     ],
+     "bonne": 0,
+     "ok": "sacai, marque japonaise, repense les silhouettes de WIP en 2023.",
+     "ko": "Non : la page d'histoire de WIP cite sacai comme la marque japonaise de 2023."
+    },
+    {
+     "q": "À quel prix est l'OG Double Knee Patta au rayon français ?",
+     "options": [
+      "119 €",
+      "199 €",
+      "349 €"
+     ],
+     "bonne": 1,
+     "ok": "199 €, contre 119 à 149 € pour un OG Double Knee de base.",
+     "ko": "Non : 199 €. 349 € est le prix de l'OG Active Jacket Patta."
+    },
+    {
+     "q": "Une annonce Vinted à 295 € est un prix de vente.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "C'est un prix demandé, pas un prix payé.",
+     "ko": "C'est faux : c'est le prix demandé par le vendeur, pas le prix de vente."
+    }
+   ]
+  },
+  {
+   "titre": "Fakes",
+   "accroche": "Sur Vinted, un faux Carhartt WIP se repère rarement à l'étiquette seule : il se repère en croisant trois contrôles.",
+   "versus": [
+    {
+     "src": "etiquette.jpg",
+     "cap": "L'étiquette carrée d'une pièce Carhartt américaine, cousue sur une toile brune : le C orange et le mot carhartt. Photo : Olgierd Rudak, CC0"
+    },
+    {
+     "src": "rayon.jpg",
+     "cap": "Des pièces Carhartt WIP en rayon à Hambourg : casquette, sac et tee-shirts avec le carré de la marque, à comparer aux photos officielles. Photo : Mangan02, CC BY-SA 4.0"
+    }
+   ],
+   "chiffre": {
+    "v": "I0xxxxx",
+    "t": "le format du code produit de la plupart des pièces WIP, que tu retrouves dans la référence de la fiche officielle."
+   },
+   "paras": [
+    "Je n'ai trouvé aucune documentation officielle de Carhartt WIP sur les faux. Les guides en ligne sont des blogs de revendeurs ou des pages de services d'authentification, qui vendent quelque chose et ne disent pas tous la même chose. Retiens donc ce que tu peux vérifier toi-même, et traite le reste comme des croyances. Le seul document officiel que j'ai pu lire est la politique d'authenticité de Vinted.",
+    "Premier contrôle, le code produit. Les codes WIP ressemblent à I031501, suivi d'un code de couleur : on les retrouve dans la fiche officielle, par exemple I031501_HZ_02 pour un Double Knee Hamilton Brown rinsed. Le site japonais utilise les mêmes codes. Selon les guides, le code figure sur l'étiquette interne : un code qui ne mène à aucune fiche est un très mauvais signe.",
+    "Deuxième contrôle, le label extérieur. Les fiches WIP parlent d'un Square Label cousu sur la poche arrière (Master, Sid, Klondike, Brandon), d'un label en cuir synthétique (Ruben, Payson), d'un Flag Label (Module) ou d'une étiquette Carhartt WIP sur la poche arrière droite (Newel). Un label qui ne correspond pas à la fiche du modèle est un signal. Selon un revendeur, une étiquette WIP sur une coupe de travail américaine est un drapeau rouge.",
+    "Troisième contrôle, la cohérence entre tissu, coupe et prix. Un même nom peut venir en toile, en denim ou en velours : un Double Knee dans un tissu que la fiche officielle ne propose pas est suspect. Un prix très bas l'est aussi, mais le 30/11 près de 350 articles du rayon homme sont à moitié prix : compare avec les soldes avant de crier au faux. Les blogs citent aussi les zips (souvent YKK), la typographie et le poids ressenti : ce sont des indices faibles.",
+    "Sur Vinted, la règle de la plateforme t'aide. Les contrefaçons sont interdites, l'annonce est supprimée et le compte suspendu, et Vinted peut demander une preuve (reçu, étiquettes, logos, coutures, codes) pour les marques très copiées. Elle propose une « Vérification de l'article » facultative, dont je n'ai pas lu le prix. Demande donc au vendeur la photo de l'étiquette de composition, celle du code et celle du label de poche."
+   ],
+   "tableau": {
+    "cols": [
+     "Contrôle",
+     "Où le faire"
+    ],
+    "rows": [
+     [
+      "Code produit",
+      "Étiquette contre fiche officielle"
+     ],
+     [
+      "Label extérieur",
+      "Poche arrière, selon la fiche"
+     ],
+     [
+      "Tissu et poids",
+      "Composition de la fiche"
+     ],
+     [
+      "Prix",
+      "Rayon, soldes, annonces"
+     ],
+     [
+      "Vendeur",
+      "Photos nettes de l'étiquette"
+     ]
+    ]
+   },
+   "note": "Les repères de la liste (YKK, typographie, dents de zip) viennent de blogs de revendeurs : ce sont des croyances utiles, pas des faits de la marque. Je n'ai pas pu lire le guide Reddit sur les faux WIP, dont le serveur refuse l'accès.",
+   "citation": "Un indice isolé ne prouve rien ; trois qui concordent comptent.",
+   "quiz": [
+    {
+     "q": "Où trouver le code produit officiel d'un modèle ?",
+     "options": [
+      "Dans la référence de la fiche WIP",
+      "Sur le numéro de commande Vinted",
+      "Au dos de l'annonce"
+     ],
+     "bonne": 0,
+     "ok": "Dans la référence de la fiche officielle, par exemple I031501_HZ_02.",
+     "ko": "Non : Vinted ne donne pas ce code. Il se lit sur la fiche officielle de la marque."
+    },
+    {
+     "q": "Vinted supprime un article contrefait et suspend le compte.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 0,
+     "ok": "C'est ce que dit sa politique d'authenticité.",
+     "ko": "C'est vrai : la politique d'authenticité prévoit la suppression de l'annonce et la suspension du compte."
+    },
+    {
+     "q": "Quel indice est le plus faible ?",
+     "options": [
+      "Un code qui renvoie à la fiche",
+      "Un zip de marque YKK",
+      "Une composition identique à la fiche"
+     ],
+     "bonne": 1,
+     "ok": "Les blogs en parlent, mais la marque ne le confirme pas.",
+     "ko": "Non : le code et la composition se vérifient sur la fiche officielle. Le zip YKK n'est cité que par des blogs."
+    }
+   ]
+  },
+  {
+   "titre": "Test",
+   "accroche": "Cinq gestes, moins d'une minute chacun, en boutique ou sur une annonce Vinted.",
+   "chiffre": {
+    "v": "5 gestes",
+    "t": "avant de payer : le code, le tissu, la cuisse, le label, le prix."
+   },
+   "paras": [
+    "Ces gestes ne sont pas des tests officiels de la marque : ils éliminent les pièces douteuses, ils ne certifient rien. Chacun s'appuie sur un chiffre que tu peux lire sur la fiche officielle du modèle. Garde donc cette fiche ouverte sur ton téléphone pendant que tu regardes la pièce. Chaque geste prend moins d'une minute parce qu'il n'utilise qu'un chiffre de la fiche : un code, un tissu, une cuisse, un label, un prix.",
+    "En boutique, tu peux tout toucher. Sur Vinted, tu dois tout demander : la photo de l'étiquette de composition, du code produit, du label de poche arrière, de l'intérieur à plat, et la cuisse et la ceinture mesurées à plat. Une annonce sans photo lisible de l'étiquette est déjà une information. Demande aussi une photo du pantalon posé à plat à côté d'un mètre, pour mesurer sans te fier à la description.",
+    "Au Japon, les gestes sont les mêmes. Cherche le nom du modèle et le code sur l'étiquette, puis compare avec la fiche de carhartt-wip.jp : les codes japonais reprennent ceux de la fiche française, comme I031501 pour le Double Knee. Les prix du site japonais sont affichés toutes taxes comprises : le mot 税込 veut dire taxe incluse, donc divise par 1,1 pour comparer.",
+    "Après l'achat, note le prix payé, le prix neuf du jour, le tissu et la cuisse mesurée. Au bout de dix pièces, tu sais quels modèles tiennent leur prix à la revente et lesquels se trouvent moins cher neufs en solde. Garde aussi les preuves d'achat et la photo de chaque étiquette : Vinted dit pouvoir réclamer des preuves d'authenticité. Ce tableau vaut mieux qu'un conseil.",
+    "Fais ces gestes dans l'ordre. Le code d'abord, parce qu'il prend une minute et élimine tout de suite les annonces qui ne correspondent à aucune fiche. Le prix vient en dernier, une fois que tu sais ce que la pièce est vraiment."
+   ],
+   "etapes": [
+    {
+     "titre": "Le code",
+     "texte": "Lis le nom du modèle et le code, de type I0xxxxx, sur l'étiquette interne. Cherche-le sur carhartt-wip.com. Sur Vinted : demande la photo de l'étiquette avant de parler prix."
+    },
+    {
+     "titre": "Le tissu",
+     "texte": "Compare la composition et le poids avec la ligne de la fiche : toile Dearborn 12 oz, ripstop Columbia 6,5 oz, denim Smith 13,5 oz. Si l'annonce dit Single Knee et que le tissu est léger, vérifie que ce n'est pas un Postal."
+    },
+    {
+     "titre": "La cuisse",
+     "texte": "Pose le pantalon à plat et mesure la cuisse sous la couture d'entrejambe. Compare avec le guide de la fiche : par exemple 36 cm pour un Double Knee en taille 32."
+    },
+    {
+     "titre": "Le label",
+     "texte": "Regarde où est le label : poche arrière pour la plupart des pantalons, label en cuir synthétique sur le Ruben et le Payson. Compare avec la photo officielle du même coloris."
+    },
+    {
+     "titre": "Le prix",
+     "texte": "Cherche le prix neuf du jour et le prix soldé avant d'accepter un prix d'occasion. Le 30/11, beaucoup de coloris sont à moitié prix sur le site de la marque."
+    }
+   ],
+   "note": "Je n'ai pas trouvé de test officiel de la marque : ces gestes sont ma méthode de contrôle, construite à partir des fiches. Le test à la flamme ou le test de froissage qu'on trouve en ligne ne sont pas des sources de Carhartt WIP, et je ne les recommande pas ici.",
+   "citation": "Retrouve la pièce sur la fiche officielle avant de parler prix.",
+   "quiz": [
+    {
+     "q": "Que dois-tu mesurer à plat pour comparer à la fiche ?",
+     "options": [
+      "La cuisse sous la couture d'entrejambe",
+      "Le tour de cou",
+      "La hauteur de poche"
+     ],
+     "bonne": 0,
+     "ok": "La cuisse, sous la couture d'entrejambe : c'est le chiffre que la fiche publie.",
+     "ko": "Non : la fiche ne donne ni tour de cou ni hauteur de poche. Elle donne la cuisse, mesurée sous la couture d'entrejambe."
+    },
+    {
+     "q": "Sur Vinted, une annonce sans photo d'étiquette est déjà une information.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 0,
+     "ok": "Sans étiquette lisible, tu ne peux ni lire le code ni comparer la composition.",
+     "ko": "C'est vrai : sans photo d'étiquette, tu ne peux ni lire le code ni comparer la composition."
+    },
+    {
+     "q": "Quel geste vérifie que le tissu est le bon ?",
+     "options": [
+      "Lire la composition et le poids",
+      "Compter les poches",
+      "Mesurer le col"
+     ],
+     "bonne": 0,
+     "ok": "La composition et le poids se comparent à la ligne de tissu de la fiche.",
+     "ko": "Non : le tissu se vérifie en lisant la composition et le poids, puis en les comparant à la fiche."
+    }
+   ]
+  },
+  {
+   "titre": "Prix",
+   "accroche": "Un Double Knee coûte 129 € plein tarif, 64,50 € en Black Friday, 137 € détaxé au Japon et 59 € de médiane sur Vinted.",
+   "chiffre": {
+    "v": "+4 à +27 %",
+    "t": "d'écart entre le prix japonais hors taxe converti et le prix TTC français, sur 8 références au même code (30/11)."
+   },
+   "paras": [
+    "Prix neufs en France, relevés sur carhartt-wip.com le 30/11/2026, TTC, plein tarif : Marlow 79 à 119 €, Master 99 €, Landon 89 à 139 €, Single Knee 99 à 149 €, Double Knee 109 à 159 €, OG Double Knee 119 à 149 €, Regular Cargo 119 €. Côté vestes, l'OG Active Jacket va de 179 à 249 € sur les coloris courants et le Michigan Coat de 159 à 189 €. Le même jour, près de 350 articles du rayon homme sont à moitié prix : Single Knee de 59,50 à 74,50 €, Double Knee de 54,50 à 79,50 €, Michigan Coat à 94,50 €. Ces prix de Black Friday auront bougé quand tu liras.",
+    "Au Japon, la détaxe a changé le 1er novembre 2026 : tu paies le prix TTC (taxe de 10 %) et la taxe t'est remboursée au départ, après contrôle de tes achats par la douane. Il faut au moins 5 000 ¥ hors taxe par jour et par magasin, partir dans les 90 jours, et présenter tous les articles du même ticket, donc pas en soute. Sur le site japonais, le Double Knee Hamilton Brown rinsed est à 26 400 ¥ TTC, soit 24 000 ¥ hors taxe et environ 137 € au cours de la BCE du 27/11 (174,81 ¥ pour 1 €). En France, le même modèle est à 129 € TTC.",
+    "J'ai comparé huit références au même code produit entre le site japonais et le site français : Double Knee, Single Knee, Marlow, Regular Cargo, OG Master, Payson, OG Single Knee rigid et OG Active Jacket. Hors taxe et converti, le Japon est plus cher dans les huit cas, de 4 % pour l'OG Master à 27 % pour l'OG Single Knee rigid ; le Marlow coûterait 97 € contre 79 €. Pour que le Japon détaxé égale la France, il faudrait environ 186 ¥ pour 1 € sur le Double Knee, 189 sur l'OG Active et 215 sur le Marlow. Je n'ai pas relevé les boutiques physiques ni les pièces exclusives au Japon.",
+    "Au retour, la douane française accorde 430 € de franchise par voyageur arrivant en avion ou en bateau ; au-dessus, tout ce que tu rapportes est à déclarer avec TVA et droits, sur la totalité et pas seulement sur l'excédent. Pour des achats destinés à la revente, je n'ai pas lu les règles : à vérifier avec la douane. Les outlets existent aussi : Weil am Rhein et des centres McArthurGlen (Roermond, Neumünster), dont l'un annonce 60 % de remise supplémentaire sur une sélection pour le Black Friday. Je n'ai relevé aucun prix d'outlet.",
+    "En occasion, les prix demandés sur Vinted le 30/11 (première page de résultats, marque Carhartt WIP) ont pour médianes : Double Knee 59 € sur 36 annonces, Single Knee 40 €, Regular Cargo 47,50 €, Marlow 45 €, Michigan Coat 120 €, OG Active Jacket 142,50 €, Detroit Jacket 135 €. Un Double Knee neuf soldé à 54,50-79,50 € est donc au niveau de la médiane d'occasion demandée. Ce sont des prix demandés, pas des prix de vente, et l'échantillon n'est pas représentatif. Note dans ton tableau le prix, la date et le tissu de chaque relevé : un prix sans date ne vaut rien, et ceux de ce cours sont tous du 30/11/2026."
+   ],
+   "tableau": {
+    "cols": [
+     "Même Double Knee",
+     "Prix (30/11)"
+    ],
+    "rows": [
+     [
+      "France, plein tarif",
+      "129 €"
+     ],
+     [
+      "France, soldé (autre coloris)",
+      "64,50 €"
+     ],
+     [
+      "Japon, TTC (≈ 151 €)",
+      "26 400 ¥"
+     ],
+     [
+      "Japon, hors taxe (≈ 137 €)",
+      "24 000 ¥"
+     ],
+     [
+      "Vinted, médiane demandée",
+      "59 €"
+     ]
+    ]
+   },
+   "note": "Les prix de Vinted sont des prix demandés, pas payés. Aucun prix d'outlet n'est relevé, et je ne connais pas les frais éventuels de remboursement de la détaxe japonaise : les pages que j'ai lues n'en parlent pas. Ce calcul n'est pas un conseil d'achat : refais-le avec le cours du jour.",
+   "citation": "Avant d'acheter au Japon, divise les yens hors taxe par le cours et compare au prix français.",
+   "quiz": [
+    {
+     "q": "Comment obtient-on le prix japonais hors taxe à partir du prix TTC (taxe de 10 %) ?",
+     "options": [
+      "Prix TTC divisé par 1,1",
+      "Prix TTC multiplié par 1,1",
+      "Prix TTC moins 5 000 ¥"
+     ],
+     "bonne": 0,
+     "ok": "26 400 ¥ divisés par 1,1 donnent 24 000 ¥.",
+     "ko": "Non : on divise le prix TTC par 1,1. 26 400 ¥ donnent 24 000 ¥ hors taxe."
+    },
+    {
+     "q": "Depuis le 1er novembre 2026, quand la détaxe japonaise est-elle remboursée ?",
+     "options": [
+      "À la caisse",
+      "Au départ du Japon, après contrôle de la douane",
+      "Six mois après, par la poste"
+     ],
+     "bonne": 1,
+     "ok": "Tu paies TTC, et la taxe est remboursée après la confirmation de l'exportation par la douane.",
+     "ko": "Non : depuis le 1er novembre 2026, tu paies TTC et la taxe est remboursée au départ, après contrôle de la douane."
+    },
+    {
+     "q": "Le 30/11, l'OG Active Jacket noire stone canvas coûte moins cher au Japon qu'en France, hors taxe et au cours de la BCE.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Au Japon, 47 000 ¥ hors taxe font environ 269 € ; en France elle est à 249 €.",
+     "ko": "C'est faux : environ 269 € hors taxe au Japon contre 249 € en France."
+    },
+    {
+     "q": "Quelle franchise de douane pour un voyageur arrivant en avion ?",
+     "options": [
+      "150 €",
+      "430 €",
+      "1 000 €"
+     ],
+     "bonne": 1,
+     "ok": "430 € par personne ; au-delà, tout est déclaré et taxé.",
+     "ko": "Non : la franchise est de 430 € par voyageur en avion ou en bateau."
+    }
+   ]
+  }
+ ],
+ "credits_titre": "Sources : carhartt-wip.com (fiches, guides des tailles, histoire, durabilité, mentions légales, rayons France du 30/11/2026), carhartt-wip.jp (prix japonais), Detroit Historical Society, Wikipédia (Carhartt, pantalon cargo, velours côtelé, toile duck, ripstop, chino, denim), Gear Patrol, Grailed, Highsnobiety, ministère japonais MLIT (détaxe), douane française, BCE (taux du 27/11), Vinted (annonces du 30/11 et politique d'authenticité), Friptadium et Stickabush (blogs de revendeurs), McArthurGlen. Les faits, les contradictions, les incertains et les liens sont dans <a href=\"https://github.com/damienrsl/cours-carhartt/blob/main/recherche.md\">recherche.md sur GitHub</a>. Retour au <a href=\"https://damienrsl.github.io/cours-vetement/\">hub du cours</a>. Photos Wikimedia Commons, créditées sous chaque image.",
+ "credits": []
+}
