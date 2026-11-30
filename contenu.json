@@ -1023,8 +1023,8 @@
     }
    ],
    "chiffre": {
-    "v": "I0xxxxx",
-    "t": "le format du code produit de la plupart des pièces WIP, que tu retrouves dans la référence de la fiche officielle."
+    "v": "I0",
+    "t": "suivi de 5 caractères : c'est le format du code produit de la plupart des pièces WIP, que tu retrouves dans la référence de la fiche officielle."
    },
    "paras": [
     "Je n'ai trouvé aucune documentation officielle de Carhartt WIP sur les faux. Les guides en ligne sont des blogs de revendeurs ou des pages de services d'authentification, qui vendent quelque chose et ne disent pas tous la même chose. Retiens donc ce que tu peux vérifier toi-même, et traite le reste comme des croyances. Le seul document officiel que j'ai pu lire est la politique d'authenticité de Vinted.",
@@ -1102,8 +1102,8 @@
    "titre": "Test",
    "accroche": "Cinq gestes, moins d'une minute chacun, en boutique ou sur une annonce Vinted.",
    "chiffre": {
-    "v": "5 gestes",
-    "t": "avant de payer : le code, le tissu, la cuisse, le label, le prix."
+    "v": "5",
+    "t": "gestes avant de payer : le code, le tissu, la cuisse, le label, le prix."
    },
    "paras": [
     "Ces gestes ne sont pas des tests officiels de la marque : ils éliminent les pièces douteuses, ils ne certifient rien. Chacun s'appuie sur un chiffre que tu peux lire sur la fiche officielle du modèle. Garde donc cette fiche ouverte sur ton téléphone pendant que tu regardes la pièce. Chaque geste prend moins d'une minute parce qu'il n'utilise qu'un chiffre de la fiche : un code, un tissu, une cuisse, un label, un prix.",
