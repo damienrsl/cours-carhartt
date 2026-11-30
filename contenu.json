@@ -67,11 +67,11 @@
     {
      "q": "Pour quels ouvriers Hamilton Carhartt a-t-il d'abord cousu une salopette ?",
      "options": [
-      "Les cheminots",
       "Les marins",
+      "Les cheminots",
       "Les mineurs"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Après une discussion avec un homme du chemin de fer, il cousait une salopette en duck et en denim pour les cheminots.",
      "ko": "Non : c'est le chemin de fer. La salopette en coton duck et en denim était pour les cheminots."
     },
@@ -88,11 +88,11 @@
     {
      "q": "Où se trouve le siège de Carhartt aujourd'hui ?",
      "options": [
-      "Detroit",
       "Dearborn",
+      "Detroit",
       "Chicago"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "À Dearborn, ville voisine de Detroit, où la marque est née.",
      "ko": "Non : le siège est à Dearborn, la ville voisine de Detroit."
     }
@@ -250,8 +250,8 @@
      "q": "Que veut dire « 8 Wales » sur un velours Coventry ?",
      "options": [
       "8 côtes par pouce",
-      "8 poches",
-      "8 onces"
+      "8 onces",
+      "8 poches"
      ],
      "bonne": 0,
      "ok": "Une wale est une côte du velours, et leur nombre se compte par pouce : ici 8 côtes assez larges.",
@@ -260,9 +260,9 @@
     {
      "q": "Quel tissu WIP est un ripstop de coton léger ?",
      "options": [
-      "Denison",
+      "Edgewood",
       "Columbia",
-      "Edgewood"
+      "Denison"
      ],
      "bonne": 1,
      "ok": "Le Columbia, 6,5 oz, celui du Regular Cargo, de l'Aviation et du Kade.",
@@ -282,10 +282,10 @@
      "q": "Environ combien pèse un tissu de 12 oz par yard carré ?",
      "options": [
       "340 g/m²",
-      "407 g/m²",
-      "120 g/m²"
+      "120 g/m²",
+      "407 g/m²"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "12 onces font 340 g, qu'on divise par 0,836 m² : environ 407 g/m².",
      "ko": "Non : 340 g est la masse de 12 onces. Rapportée à un yard carré de 0,836 m², on arrive à environ 407 g/m²."
     }
@@ -353,30 +353,30 @@
     {
      "q": "Quel détail repère un pantalon de menuisier ?",
      "options": [
-      "Poches à outils et boucle porte-marteau",
       "Cordons de serrage aux chevilles",
-      "Ceinture élastiquée"
+      "Ceinture élastiquée",
+      "Poches à outils et boucle porte-marteau"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "C'est ce que citent les fiches WIP : poches à outils et boucle porte-marteau.",
      "ko": "Non : les cordons sont ceux de l'OG Cargo et la ceinture élastiquée celle du Flint. Le menuisier se reconnaît à ses poches à outils et à sa boucle porte-marteau."
     },
     {
      "q": "Combien de plus coûte un Single Knee en heavy stone wash qu'en rigid ?",
      "options": [
-      "10 €",
       "50 €",
+      "10 €",
       "100 €"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "99 € contre 149 € : 50 € d'écart pour la même coupe.",
      "ko": "Non : 99 € en rigid, 149 € en heavy stone wash, soit 50 € d'écart."
     },
     {
      "q": "Lequel est en polyester-coton léger ?",
      "options": [
-      "Single Knee",
       "Double Knee",
+      "Single Knee",
       "Postal Single Knee"
      ],
      "bonne": 2,
@@ -441,11 +441,11 @@
     {
      "q": "Quel cargo est slim, avec des sangles aux chevilles ?",
      "options": [
+      "Osborn",
       "Aviation",
-      "OG Cargo",
-      "Osborn"
+      "OG Cargo"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "L'Aviation : slim, sangles ajustables à la taille et aux chevilles, taille basse.",
      "ko": "Non : l'OG Cargo est relaxed loose avec des cordons et l'Osborn une popeline. Le slim à sangles, c'est l'Aviation."
     },
@@ -524,33 +524,33 @@
     {
      "q": "Quel chino est slim tapered avec du stretch ?",
      "options": [
-      "Sid",
       "Master",
+      "Sid",
       "Harold"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Le Sid : sergé stretch Lamar, slim tapered, taille basse.",
      "ko": "Non : le Master est relaxed tapered et le Harold regular straight. Le slim stretch, c'est le Sid."
     },
     {
      "q": "Quelle est la composition du sergé Denison ?",
      "options": [
+      "100 % nylon",
       "100 % coton",
-      "65 % polyester, 35 % coton",
-      "100 % nylon"
+      "65 % polyester, 35 % coton"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "65 % polyester, 35 % coton, 8,8 oz.",
      "ko": "Non : le Denison est un mélange, 65 % polyester et 35 % coton."
     },
     {
      "q": "Quel chino est en coton sergé épais de 11,2 oz, à 89 € ?",
      "options": [
-      "Module",
       "Harold",
-      "Calder"
+      "Calder",
+      "Module"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Le Module : coton sergé Watertown de 11,2 oz, relaxed tapered, 89 €.",
      "ko": "Non : le Harold est en polyester-coton Denison et le Calder en sergé Jefferson. Le coton sergé de 11,2 oz à 89 €, c'est le Module."
     }
@@ -612,11 +612,11 @@
     {
      "q": "Quel jean WIP a une jambe ballon ?",
      "options": [
-      "Ruben",
       "Marlow",
-      "Klondike"
+      "Klondike",
+      "Ruben"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Le Ruben (barrel-leg) : cuisse 38 cm en 32.",
      "ko": "Non : le Marlow est relaxed straight et le Klondike regular tapered. La jambe ballon, c'est le Ruben."
     },
@@ -624,10 +624,10 @@
      "q": "Payson « wide straight » : combien de cuisse en taille 32 ?",
      "options": [
       "31 cm",
-      "35 cm",
-      "41 cm"
+      "41 cm",
+      "35 cm"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "35 cm, soit 2 cm de plus que le Marlow.",
      "ko": "Non : 35 cm. Sa largeur est en bas de jambe, pas aux cuisses."
     },
@@ -797,22 +797,22 @@
     {
      "q": "Quel chiffre de largeur la marque publie-t-elle sur les fiches ?",
      "options": [
-      "La cuisse",
       "L'ourlet",
+      "La cuisse",
       "Le genou"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "La cuisse, mesurée sous la couture d'entrejambe. L'ourlet et le genou ne sont pas publiés.",
      "ko": "Non : la marque publie la cuisse, jamais l'ourlet ni le genou."
     },
     {
      "q": "Quelle est la ceinture réelle d'un Double Knee en taille 32 ?",
      "options": [
+      "96 cm",
       "81 cm",
-      "88 cm",
-      "96 cm"
+      "88 cm"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "44 cm à plat, soit 88 cm : environ 34,6 pouces.",
      "ko": "Non : la fiche donne 44 cm à plat, donc 88 cm de tour."
     },
@@ -820,8 +820,8 @@
      "q": "Lequel a la cuisse la plus fine en taille 32 ?",
      "options": [
       "Sid",
-      "Marlow",
-      "Payson"
+      "Payson",
+      "Marlow"
      ],
      "bonne": 0,
      "ok": "Le Sid : 31,5 cm.",
@@ -895,22 +895,22 @@
     {
      "q": "Quelle veste est un Chore Coat sans doublure ?",
      "options": [
-      "Michigan Coat",
       "OG Santa Fe",
+      "Michigan Coat",
       "OG Chicago"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Le Michigan Coat : inspiré du Chore Coat, non doublé, col en velours côtelé.",
      "ko": "Non : l'OG Santa Fe et l'OG Chicago sont doublés (matelassés). Le Chore Coat sans doublure, c'est le Michigan Coat."
     },
     {
      "q": "Qu'a fêté WIP en 2025 ?",
      "options": [
+      "Les 30 ans de la marque",
       "Les 50 ans de l'Active Jacket",
-      "Les 100 ans du Chore Coat",
-      "Les 30 ans de la marque"
+      "Les 100 ans du Chore Coat"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Les 50 ans de l'Active Jacket, avec Sedimental Works, présentés à la Tate Modern.",
      "ko": "Non : en 2025, WIP a célébré les 50 ans de l'Active Jacket."
     },
@@ -978,11 +978,11 @@
     {
      "q": "Quelle marque japonaise collabore avec WIP en 2023 ?",
      "options": [
-      "sacai",
+      "Toogood",
       "Patta",
-      "Toogood"
+      "sacai"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "sacai, marque japonaise, repense les silhouettes de WIP en 2023.",
      "ko": "Non : la page d'histoire de WIP cite sacai comme la marque japonaise de 2023."
     },
@@ -990,10 +990,10 @@
      "q": "À quel prix est l'OG Double Knee Patta au rayon français ?",
      "options": [
       "119 €",
-      "199 €",
-      "349 €"
+      "349 €",
+      "199 €"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "199 €, contre 119 à 149 € pour un OG Double Knee de base.",
      "ko": "Non : 199 €. 349 € est le prix de l'OG Active Jacket Patta."
     },
@@ -1088,11 +1088,11 @@
     {
      "q": "Quel indice est le plus faible ?",
      "options": [
-      "Un code qui renvoie à la fiche",
       "Un zip de marque YKK",
+      "Un code qui renvoie à la fiche",
       "Une composition identique à la fiche"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Les blogs en parlent, mais la marque ne le confirme pas.",
      "ko": "Non : le code et la composition se vérifient sur la fiche officielle. Le zip YKK n'est cité que par des blogs."
     }
@@ -1140,11 +1140,11 @@
     {
      "q": "Que dois-tu mesurer à plat pour comparer à la fiche ?",
      "options": [
-      "La cuisse sous la couture d'entrejambe",
       "Le tour de cou",
+      "La cuisse sous la couture d'entrejambe",
       "La hauteur de poche"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "La cuisse, sous la couture d'entrejambe : c'est le chiffre que la fiche publie.",
      "ko": "Non : la fiche ne donne ni tour de cou ni hauteur de poche. Elle donne la cuisse, mesurée sous la couture d'entrejambe."
     },
@@ -1161,11 +1161,11 @@
     {
      "q": "Quel geste vérifie que le tissu est le bon ?",
      "options": [
-      "Lire la composition et le poids",
       "Compter les poches",
+      "Lire la composition et le poids",
       "Mesurer le col"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "La composition et le poids se comparent à la ligne de tissu de la fiche.",
      "ko": "Non : le tissu se vérifie en lisant la composition et le poids, puis en les comparant à la fiche."
     }
@@ -1230,11 +1230,11 @@
     {
      "q": "Depuis le 1er novembre 2026, quand la détaxe japonaise est-elle remboursée ?",
      "options": [
+      "Six mois après, par la poste",
       "À la caisse",
-      "Au départ du Japon, après contrôle de la douane",
-      "Six mois après, par la poste"
+      "Au départ du Japon, après contrôle de la douane"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Tu paies TTC, et la taxe est remboursée après la confirmation de l'exportation par la douane.",
      "ko": "Non : depuis le 1er novembre 2026, tu paies TTC et la taxe est remboursée au départ, après contrôle de la douane."
     },
@@ -1251,11 +1251,11 @@
     {
      "q": "Quelle franchise de douane pour un voyageur arrivant en avion ?",
      "options": [
-      "150 €",
       "430 €",
-      "1 000 €"
+      "1 000 €",
+      "150 €"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "430 € par personne ; au-delà, tout est déclaré et taxé.",
      "ko": "Non : la franchise est de 430 € par voyageur en avion ou en bateau."
     }
@@ -1263,5 +1263,6 @@
   }
  ],
  "credits_titre": "Sources : carhartt-wip.com (fiches, guides des tailles, histoire, durabilité, mentions légales, rayons France du 30/11/2026), carhartt-wip.jp (prix japonais), Detroit Historical Society, Wikipédia (Carhartt, pantalon cargo, velours côtelé, toile duck, ripstop, chino, denim), Gear Patrol, Grailed, Highsnobiety, ministère japonais MLIT (détaxe), douane française, BCE (taux du 27/11), Vinted (annonces du 30/11 et politique d'authenticité), Friptadium et Stickabush (blogs de revendeurs), McArthurGlen. Les faits, les contradictions, les incertains et les liens sont dans <a href=\"https://github.com/damienrsl/cours-carhartt/blob/main/recherche.md\">recherche.md sur GitHub</a>. Retour au <a href=\"https://damienrsl.github.io/cours-vetement/\">hub du cours</a>. Photos Wikimedia Commons, créditées sous chaque image.",
- "credits": []
+ "credits": [],
+ "_melange": true
 }
